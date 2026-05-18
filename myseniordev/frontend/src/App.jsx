@@ -1,6 +1,7 @@
 import React from "react";
 import ChatInput from "./components/ChatInput.jsx";
 import Editor from "./components/Editor.jsx";
+import FileWorkspace from "./components/FileWorkspace.jsx";
 import ModeSelector from "./components/ModeSelector.jsx";
 import ReviewPanel from "./components/ReviewPanel.jsx";
 import { useReview } from "./hooks/useReview.js";
@@ -110,6 +111,10 @@ export default function App() {
             >
               {concise ? "Concise mode: ON" : "Concise mode: OFF"}
             </button>
+
+            <div style={{ height: 12 }} />
+
+            <FileWorkspace setCode={setCode} disabled={loading} />
 
             <div style={{ height: 12 }} />
 
