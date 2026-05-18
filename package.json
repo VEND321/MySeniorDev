@@ -1,0 +1,9 @@
+{
+  "name": "myseniordev-root",
+  "private": true,
+  "scripts": {
+    "dev": "cd myseniordev && npm run dev",
+    "install:all": "cd myseniordev && npm install"
+  }
+}
+
